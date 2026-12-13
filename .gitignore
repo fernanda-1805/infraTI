@@ -1,0 +1,14 @@
+# Credenciales locales
+config/config.php
+.env
+
+# Dependencias
+/vendor/
+/node_modules/
+
+# Sistema / editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
